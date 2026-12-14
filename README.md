@@ -19,7 +19,7 @@ docker pull medisyslab/leap:2.7.0
 
 ### 2. Install Custom CUDA Extensions
 
-First, clone and install the **[FLEET]**(https://github.com/minwoo-yu/ENCORE) package from GitHub, then build the local CUDA extensions using the provided `Makefile`:
+First, clone and install the **[FLEET](https://github.com/minwoo-yu/ENCORE)** package from GitHub, then build the local CUDA extensions using the provided `Makefile`:
 
 ```bash
 # Clone and install FLEET extension
